@@ -180,7 +180,7 @@ report_df.to_csv(
 # 9. MENYIMPAN MODEL RANDOM FOREST
 # ----------------------------------------------------------
 
-MODEL_PATH = MODEL_DIR / "model_ketik.joblib"
+MODEL_PATH = MODEL_DIR / "model_cmu_validation.joblib"
 
 joblib.dump(model, MODEL_PATH)
 
@@ -216,7 +216,7 @@ print("PROSES TRAINING SELESAI")
 print("=" * 55)
 
 print("\nModel tersimpan:")
-print("Models/model_ketik.joblib")
+print("Models/model_cmu_validation.joblib")
 
 print("\nHasil evaluasi:")
 print("Results/validasi_ketik.json")

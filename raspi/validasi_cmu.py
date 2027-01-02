@@ -15,7 +15,7 @@ from sklearn.metrics import (
 # Lokasi project
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 
-MODEL_PATH = PROJECT_DIR / "Models" / "model_ketik.joblib"
+MODEL_PATH = PROJECT_DIR / "Models" / "model_cmu_validation.joblib"
 TEST_PATH = PROJECT_DIR / "Results" / "test_cmu.csv"
 RESULT_DIR = PROJECT_DIR / "Results"
 
@@ -119,7 +119,7 @@ print(f"F1 Macro    : {f1_macro:.4f}")
 print(f"F1 Weighted : {f1_weighted:.4f}")
 
 print("\nHasil validasi berhasil disimpan!")
-print("Model yang digunakan: model_ketik.joblib")
+print("Model yang digunakan: model_cmu_validation.joblib")
 print("Output: Results/validasi_ketik.json")
 
 print("\nVALIDASI SELESAI!")

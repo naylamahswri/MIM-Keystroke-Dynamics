@@ -6,7 +6,7 @@ import joblib
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 
 # Lokasi model
-MODEL_PATH = PROJECT_DIR / "Models" / "model_ketik.joblib"
+MODEL_PATH = PROJECT_DIR / "Models" / "model_cmu_validation.joblib"
 
 # Lokasi data testing
 TEST_PATH = PROJECT_DIR / "Results" / "test_cmu.csv"
