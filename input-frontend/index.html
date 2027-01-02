@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keystroke Dynamics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Keystroke Dynamics</h1>
+    <p>Sistem Autentikasi Berdasarkan Pola Ketikan</p>
+
+    <div class="container">
+
+        <div class="form-group">
+            <label for="mode">Mode</label>
+            <select id="mode">
+                <option value="register">Pendaftaran</option>
+                <option value="test">Pengujian</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="userId">ID Pengguna</label>
+            <select id="userId">
+                <option value="B01">B01</option>
+                <option value="B02">B02</option>
+                <option value="B03">B03</option>
+                <option value="B04">B04</option>
+                <option value="B05">B05</option>
+                <option value="B06">B06</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="targetId">ID Akun Tujuan</label>
+            <select id="targetId">
+                <option value="B01">B01</option>
+                <option value="B02">B02</option>
+                <option value="B03">B03</option>
+                <option value="B04">B04</option>
+                <option value="B05">B05</option>
+                <option value="B06">B06</option>
+            </select>
+        </div>
+
+        <div class="typing-section">
+
+            <h2>Input Ketikan</h2>
+
+            <p>Ketik teks berikut, lalu tekan Enter.</p>
+
+            <div class="target-text">
+                <span>.</span>
+                <span>t</span>
+                <span>i</span>
+                <span>e</span>
+                <span>5</span>
+                <span>R</span>
+                <span>o</span>
+                <span>a</span>
+                <span>n</span>
+                <span>l</span>
+            </div>
+
+            <input 
+                type="text"
+                id="typingInput"
+                placeholder="Ketik di sini..."
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                disabled
+            >
+
+            <p id="status">Klik tombol Mulai untuk merekam.</p>
+
+            <div class="button-group">
+                <button id="startBtn">Mulai</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </div>
+
+        <div class="progress-section">
+
+            <h3>Progress Percobaan</h3>
+
+            <progress id="progressBar" value="15" max="30"></progress>"></progress>
+
+            <p id="progressText">0 / 30 Percobaan</p>
+
+            <button type="button" id="exportBtn">Ekspor JSON</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
