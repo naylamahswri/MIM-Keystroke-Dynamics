@@ -228,3 +228,11 @@ __marimo__/
 *.pdf
 daftar/
 dataset/
+# CMU dataset and generated ML models
+/Dataset/
+/Models/
+
+# Private experiment data
+/Results/train_cmu.csv
+/Results/test_cmu.csv
+/Results/validasi_ketik.json
