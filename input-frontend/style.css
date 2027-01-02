@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #EFF6FF;
+    color: #000000;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #000000;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+body > p {
+    text-align: center;
+    color: #000000;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.container {
+    background-color: #FFFFFF;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 32px;
+    border-radius: 20px;
+    border: 1px solid #BFDBFE;
+    box-shadow: 0 8px 30px rgba(59, 130, 246, 0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #BFDBFE;
+    border-radius: 10px;
+    background-color: #F8FBFF;
+    color: #000000;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.form-group select:hover {
+    border-color: #93C5FD;
+}
+
+.form-group select:focus {
+    outline: 2px solid #3B82F6;
+    outline-offset: 2px;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.typing-section {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #DBEAFE;
+    text-align: center;
+}
+
+.typing-section h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.typing-section > p {
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 16px;
+}
+
+.target-text {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 24px 0;
+}
+
+.target-text span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 46px;
+    background-color: #DBEAFE;
+    border: 1px solid #BFDBFE;
+    border-bottom: 4px solid #93C5FD;
+    border-radius: 8px;
+    color: #000000;
+    font-family: monospace;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#typingInput {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #BFDBFE;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    font-size: 18px;
+    font-family: monospace;
+    text-align: center;
+    letter-spacing: 3px;
+    color: #000000;
+    transition: all 0.2s ease;
+}
+
+#typingInput:focus {
+    outline: 2px solid #3B82F6;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+#typingInput:disabled {
+    background-color: #F8FBFF;
+    cursor: not-allowed;
+    color: #000000;
+}
+
+#typingInput::placeholder {
+    color: #000000;
+    opacity: 1;
+}
+
+#status {
+    font-size: 14px;
+    color: #000000;
+    margin-top: 12px;
+    margin-bottom: 20px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.button-group button {
+    flex: 1;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: #000000;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#startBtn {
+    background-color: #93C5FD;
+}
+
+#startBtn:hover {
+    background-color: #60A5FA;
+    transform: translateY(-2px);
+}
+
+#startBtn:active {
+    transform: translateY(0);
+}
+
+.progress-section {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #DBEAFE;
+    text-align: center;
+}
+
+.progress-section h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+#progressBar {
+    width: 100%;
+    height: 14px;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    appearance: none;
+    background-color: #DBEAFE;
+}
+
+#progressBar::-webkit-progress-bar {
+    background-color: #DBEAFE;
+    border-radius: 20px;
+}
+
+#progressBar::-webkit-progress-value {
+    background-color: #60A5FA;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+#progressBar::-moz-progress-bar {
+    background-color: #60A5FA;
+    border-radius: 20px;
+}
+
+#progressText {
+    font-size: 14px;
+    color: #000000;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 24px 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    body > p {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .target-text {
+        gap: 4px;
+    }
+
+    .target-text span {
+        width: 30px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .button-group button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+}
